@@ -1,0 +1,6 @@
+print('='*10,'Multometro\n')
+vel = float(input('Digite a velocidade do carro: '))
+if vel > 80:
+    print(f'\nSua velocidade passou dos limites! Você será multado em {(vel-80)*7:.2f} reais.')
+else:
+    print('\nOk... você tá nos dereitos, pode ir!')
