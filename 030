@@ -1,0 +1,2 @@
+num = int(input('Digite one número inteiro: '))
+print('O número escolhido é','par' if num%2 == 0 else 'impar')
