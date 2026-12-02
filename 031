@@ -1,0 +1,2 @@
+q = int(input('Digite a quantidade de kilometros percorridos na sua viagem: '))
+print('O valor que você deve pagar é', q*0.45 if q >= 200 else q*0.50 )
