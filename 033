@@ -1,0 +1,16 @@
+n = int(input('Digite um número inteiro: '))
+menor = n
+maior = n
+while True:
+    c = str(input('\nDeseja continuar? [S][N]: ')).upper()
+    while c not in 'SN':
+        print('\nThe PC naum tendeu a sua resposta! Tente novamente!')
+        c = str(input('Deseja continuar? [S][N]: ')).upper()
+    if c == 'N':
+        break
+    n = int(input('\nDigite um número inteiro: '))
+    if n > maior:
+        maior = n
+    elif n < menor:
+        menor = n
+print(f'Dado os números por ti escolhidos, cá está o maior ({maior}), e cá está o menor ({menor})!')
