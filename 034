@@ -1,0 +1,2 @@
+n = float(input("Digite o valor do seu salário: "))
+print(f"Tendo em vista que o seu salário é R$ {n:.2f},", f"O valor a ser recebido após o aumento será: R$ {n*1.10:.2f}!" if n > 1250 else f"O valor a ser recebido após o aumento será: R$ {n*1.15:.2f}!")
