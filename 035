@@ -1,0 +1,5 @@
+print('='*10, 'Traingulo or No?')
+cu1 = float(input('Digite o tamanho de uma das retas: '))
+cu2 = float(input('Digite o tamanho de uma das retas: '))
+cu3 = float(input('Digite o tamanho de uma das retas: '))
+print("Com essas retas", "é possível criar um triângulo!" if cu1 + cu2 > cu3 and cu2 + cu3 > cu1 and cu1 + cu3 > cu2 else "não é possível criar um triângulo!")
