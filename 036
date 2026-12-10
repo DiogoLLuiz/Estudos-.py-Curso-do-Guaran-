@@ -9,3 +9,5 @@ colors = {'preto':'\033[30m',
           'cinza':'\033[37m'}
 for n, c in colors.items():
     print(f"{c}{n} Test")
+for n in colors.values():
+    print(f"{n} Test")
