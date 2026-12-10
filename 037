@@ -1,0 +1,5 @@
+casa = float(input("Digite o valor do imóvel: "))
+emp = int(input("\nEm quantos anos você pretende pagar o imóvel? "))
+sal = float(input("\nDigite o valor do seu salário: "))
+print(f"\nO seu empréstimo foi aceito!!\nVocê vai pagar R$ {(casa//(emp*12)):.2f} por mês no período de {emp*12} meses."
+  if sal * 0.30 >= casa/(emp*12) else "\nEm decorrência do seu baixo poder aquisitivo, o seu empréstimo foi negado!")
