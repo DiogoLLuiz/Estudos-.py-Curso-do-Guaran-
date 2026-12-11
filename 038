@@ -1,0 +1,17 @@
+num = int(input("Digite um número inteiro: "))
+while True:
+    esc = str(input("\nEscolha -\n[1] Octal\n[2] Binário\n[3] Hexadecimal\n[4] Outro número\n[5] Fechar o programa\nDigite: "))
+    if esc in '123':
+        print('O seu número em ', end='')
+    if esc == '1':
+        print(f'octal é {oct(num)[2:]}')
+    elif esc == '2':
+        print(f'binário {bin(num)[2:]}')
+    elif esc == '3':
+        print(f'hexadecimal é {hex(num)[2:]}')
+    elif esc == '4':
+        num = int(input("Digite o novo número: "))
+    elif esc == '5':
+        break
+    else:
+        print('Opção invalida, tente novamente: ')
