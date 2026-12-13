@@ -1,0 +1,16 @@
+num = float(input('Digite um número: '))
+me = num
+ma = num
+while True:
+    f = int(input('\nDeseja digitar outro número?\n[1] Sim\n[2] Não\nEscolha: '))
+    if f == 1:
+        num = float(input('Digite outro número: '))
+        if num > ma:
+            ma = num
+        elif num < me:
+            me = num
+    if f == 2:
+        break
+    else:
+        print('Error\nResponda novamente!')
+print(f'\nO maior número digitado foi {ma} e o menor foi {me}!' if ma != me else '\nTodos ou números digitados foram iguais!')
