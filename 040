@@ -1,0 +1,33 @@
+from datetime import date
+ano = date.today().year
+can = 1
+while True:
+    g = int(input('[1] Feminino\n[2] Maculino\nDigite o número que melhor condiz com a sua situação: '))
+    if g == 1:
+        print('Não aceitamos fêmeas no exercíto!')
+        break
+    elif g == 2:
+        al = int(input('Digite o ano de seu nascimento: '))
+        id = ano - al
+        while True:
+            can += 1
+            if id >= 18:
+                print(f'Certo, então você já tem ou vai completar os {id} anos.')
+                if id - 18 != 0:
+                    print(f'Você deveria ter se alistado em {al + 18}, ou seja, você está {id - 18} anos atrasado!')
+                    break
+                else:
+                    print('Você deve se alistar esse ano!')
+                    break
+            elif id >0:
+                print(f'Certo, então você ainda não vai fazer {id} anos esse ano.')
+                print(f'Volte aqui em {al+18}')
+                break
+            else:
+                print('Data de nascimento inválida, tente novamente!')
+                al = int(input('Digite o ano de seu nascimento: '))
+                id = ano - al
+    else:
+        print('Opção inexistente, tente novamente!')
+    if can > 1:
+        break
