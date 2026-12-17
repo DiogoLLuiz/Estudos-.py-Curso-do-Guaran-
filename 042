@@ -1,0 +1,12 @@
+id = int(input('Digite a sua idade: '))
+print('D`accord com a CNN você é', end=' ')
+if id <= 9:
+    print('Mirim')
+elif 9 < id <= 14:
+    print('Infantil')
+elif 14 < id <= 19:
+    print('Junior')
+elif 19 < id <= 20:
+    print('Sênior')
+elif id > 20:
+    print('Mestre')
