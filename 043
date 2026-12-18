@@ -1,0 +1,14 @@
+print('='*10, 'Traingulo or No?')
+cu1 = float(input('Digite o tamanho de uma das retas: '))
+cu2 = float(input('Digite o tamanho de uma das retas: '))
+cu3 = float(input('Digite o tamanho de uma das retas: '))
+if cu1 + cu2 > cu3 and cu2 + cu3 > cu1 and cu1 + cu3 > cu2:
+    print('É possivel criar um triângulo',end=' ')
+    if (cu1 == cu2 and cu1 != cu3) or (cu1 == cu3 and cu1 != cu2) or (cu2 == cu3 and cu2 != cu1):
+        print('isósceles!')
+    elif cu1 != cu2 and cu1 != cu3 and cu3 != cu2:
+        print('escaleno!')
+    else:
+        print('equilátero!')
+else:
+        print('Dá não fi')
