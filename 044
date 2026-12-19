@@ -1,0 +1,15 @@
+a = float(input('Digita a sua altura: '))
+p = float(input('Digite o seu peso: '))
+imc = p/a**2
+print(f'Você está com {imc:.2f} de IMC', end='')
+if imc < 18.5:
+    print(', logo, abaixo do peso!')
+elif 18.5 <= imc < 25:
+    print(', logo, no peso ideal!')
+elif 25 <= imc < 30:
+    print(', logo, você está com sobrepeso!')
+elif 30 <= imc < 40:
+    print(', logo, você está obeso!')
+elif imc >= 40:
+    print(', logo, você sofre de obesidade mórbida!')
+    
