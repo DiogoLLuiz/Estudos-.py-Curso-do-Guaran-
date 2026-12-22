@@ -1,0 +1,19 @@
+price = float(input('Digite o preço do produto: R$ '))
+while True:
+    form = int(input('Escolha da forma de pagamento:\n[1] À vista no dinheiro ou cheque (10% de desconto)\n[2] À vista no cartão (5% de desconto)\n'
+                    '[3] Até 2x no cartão (sem desconto)\n[4] 3x ou mais no cartão (20% de juros)'
+                    '\n'))
+    if form == 1:
+        print(f'Você vai pagar R$ {price*0.80}.')
+        break
+    elif form == 2:
+        print(f'Você vai pagar R$ {price*0.95}.')
+        break
+    elif form == 3:
+        print(f'Você vai pagar R$ {price} mesmo.')
+        break
+    elif form == 4:
+        print(f'Você vai pagar R$ {price*1.20}.')
+        break
+    else:
+        print('Opção inválida!\nTente novamente!')
