@@ -1,0 +1,15 @@
+from random import choice
+lista = 'TESOURA','PEDRA','PAPEL'
+esc = choice(lista)
+dig = str(input('Digite sua escolha (Pedra, papel ou tesoura): ')).strip().upper()
+while dig not in lista:
+    print(f'Opção inválida! ({dig})\nRepita!')
+    dig = str(input('Digite sua escolha (Pedra, papel ou tesoura): ')).strip().upper()
+print(f'Você jogou {dig} e o computador jogou {esc}, logo,',end=' ')
+if esc == dig:
+    print('empataram')
+elif (esc, dig) in [('PEDRA','TESOURA'), ('PAPEL','PEDRA'), ('TESOURA','PAPEL')]:
+    print('você perdeu!')
+else:
+    print('você ganhou!')
+    
