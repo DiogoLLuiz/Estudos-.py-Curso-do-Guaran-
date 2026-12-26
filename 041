@@ -3,7 +3,6 @@ c = 0
 for a in range(matter):
     total = float(input(f'Digite a {a+1}º nota: '))
     c += total
-    print(c)
 med = c/matter
 print(f'Você ficou com {med:.2f} na média geral!')
 if med <= 5:
