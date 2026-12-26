@@ -1,0 +1,5 @@
+a = int(input('Digite um número inteiro: '))
+print(f'Numeros pares de 1 a {a}:')
+for c in range(2,a+1,2):
+    print(c)
+    
