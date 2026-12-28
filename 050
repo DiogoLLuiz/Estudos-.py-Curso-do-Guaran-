@@ -1,0 +1,8 @@
+from random import randint
+num = 0
+print('Digite uns números ai!')
+for c in range(0,randint(6,16)):
+    a = int(input(f'{c+1}º número: '))
+    if a % 2 == 0:
+        num += a
+print(f'A soma de todos os números pares digitados é: {num}')
