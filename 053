@@ -1,0 +1,12 @@
+from datetime import date
+ma = 0
+me = 0
+an = date.today().year
+for c in range(0,7):
+    p = int(input(f'Digite o ano de nascimento da {c+1}º pessoa: '))
+    if an - p >= 18:
+        ma += 1
+    else:
+        me += 1
+print(f'{ma} pessoas são maiores de idade!')
+print(f'{me} pessoas são menores de idade!')
