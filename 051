@@ -1,0 +1,10 @@
+numi = int(input('Digite um número inteiro para iniciar a contagem: '))
+raz = int(input('Digite a razão a ser seguida: '))
+q = int(input('Defina a quantidade de números a serem postos: '))
+cont = 0
+while True:
+    numi += raz
+    print(numi)
+    cont += 1
+    if cont == q:
+        break
