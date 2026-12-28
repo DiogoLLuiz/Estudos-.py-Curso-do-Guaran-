@@ -1,0 +1,21 @@
+med = 0
+mu = 0
+old = 0
+nome = list
+for c in range(0,4):
+    no = str(input(f'Digite o nome do {c+1}º individuo: '))
+    se = str(input(f'Digite o sexo do {c+1}º individuo [F] ou [M]: ')).upper()
+    while se != 'M' and se != 'F':
+        se = str(input(f'Digite o sexo do {c + 1}º individuo [F] ou [M]: '))
+    ida = int(input(f'Digite a idade do {c+1}º individuo: '))
+    med += ida
+    if se == 'F':
+        if ida < 20:
+            mu += 1
+    if se == 'M':
+        if ida > old:
+            old = ida
+            nome = no
+print(f'A média de idade dos indiviuos é {med/4:.2f}')
+print(f'Dentre os individuos, {mu} são mulheres com menos de 20 anos!')
+print(f'O homem mais velho chama-se {nome}!')
