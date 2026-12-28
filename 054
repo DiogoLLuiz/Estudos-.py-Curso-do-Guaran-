@@ -1,0 +1,11 @@
+p = float(input('Digite o peso da 1º pessoa: '))
+ma = p
+me = p
+for c in range(1,7):
+    p = float(input(f'Digite o peso da {c+1}º pessoa: '))
+    if p > ma:
+        ma = p
+    if p < me:
+        me = p
+print(f'A pessoa mais gorda possui {ma} kilos!')
+print(f'A pessoa mais magra possui {me} kilos!')
