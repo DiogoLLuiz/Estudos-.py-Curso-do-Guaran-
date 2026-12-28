@@ -1,0 +1,10 @@
+fra = str(input('Digite uma frase/palavra: ')).upper().split()
+fl = ''.join(fra)
+lis = list()
+for c in range (len(fl),0, -1):
+    lis.append(fl[c-1])
+fls = ''.join(lis)
+if fl == fls:
+    print('A frase/palavra digitada é um políndromo!')
+else:
+    print('A frase/palavra digitada não é um políndromo!')
